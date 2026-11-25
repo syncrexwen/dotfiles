@@ -30,6 +30,7 @@ brew "tealdeer"                  # Very fast implementation of tldr in Rust, a q
 brew "mise"                      # Multi-language runtime/version manager.
 brew "uv"                        # Fast Python package and project manager.
 brew "libomp"                    # OpenMP runtime used by some scientific packages.
+brew "pnpm"                      # Fast, disk space efficient package manager.
 
 # ------------------------------------------------------------
 # Core Developer Tools
