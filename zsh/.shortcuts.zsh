@@ -218,3 +218,27 @@ fi
 command -v bat >/dev/null && export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 
 command -v fzf >/dev/null && source <(fzf --zsh)
+
+
+# ============================================================
+# 12. Other integrations
+# ============================================================
+# Marta integration with zoxide
+# open one certain window with ~
+function zm() {
+  local dir
+  dir="$(zoxide query "$@")" || return
+  marta --new-window "$dir" "$HOME"
+}
+# open two dir
+function zmm() {
+  local left right
+  left="$(zoxide query "$1")" || return
+  right="$(zoxide query "$2")" || return
+  marta --new-window "$left" "$right"
+}
+# open default workspace
+function mi() {
+  marta --new-window "$HOME/Documents/00-Inbox" "$HOME"
+}
+
