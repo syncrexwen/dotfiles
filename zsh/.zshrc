@@ -73,3 +73,11 @@ zle -N edit-command-line
 bindkey -M emacs '^X^E' edit-command-line
 bindkey -M viins '^X^E' edit-command-line
 
+
+# pnpm
+export PNPM_HOME='/Users/kcwen/Library/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
