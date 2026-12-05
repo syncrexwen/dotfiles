@@ -6,4 +6,7 @@
 cask "chatgpt"                   # ChatGPT desktop app.
 cask "claude"                    # Claude desktop app.
 cask "claude-code"               # Claude Code CLI.
+brew "ollama"                    # Create, run, and share large language models (LLMs)
+brew "llama.cpp"                 # LLM inference in C/C++
+
 
