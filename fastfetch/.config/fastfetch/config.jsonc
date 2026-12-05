@@ -1,0 +1,100 @@
+
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/avatar.txt",
+    "color": {
+      "1": "#7BA3E1"
+    },
+    "padding": {
+      "top": 3,
+      "left": 1,
+      "right": 5
+    }
+  },
+
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "#7BA3E1",
+      "title": "#7BA3E1",
+      "output": "#CECDC3"
+    }
+  },
+
+  "modules": [
+    "title",
+    "break",
+    {
+      "type": "custom",
+      "format": "── SOFTWARE ─────────────────",
+      "outputColor": "#878580"
+    },
+    {
+      "type": "os",
+      "key": "  OS",
+      "keyWidth": 14
+    },
+    {
+      "type": "wm",
+      "key": "  WM",
+      "keyWidth": 14
+    },
+    {
+      "type": "shell",
+      "key": "  Shell",
+      "keyWidth": 14
+    },
+    {
+      "type": "terminal",
+      "key": "  Terminal",
+      "keyWidth": 14
+    },
+    {
+      "type": "packages",
+      "key": "󰏖  Packages",
+      "keyWidth": 14
+    },
+    {
+      "type": "uptime",
+      "key": "󰅐  Uptime",
+      "keyWidth": 14
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "── HARDWARE ─────────────────",
+      "outputColor": "#878580"
+    },
+    {
+      "type": "cpu",
+      "key": "  Chip",
+      "keyWidth": 14
+    },
+    {
+      "type": "memory",
+      "key": "󰍛  Memory",
+      "keyWidth": 14
+    },
+    {
+      "type": "disk",
+      "key": "󰋊  Disk",
+      "keyWidth": 14
+    },
+    {
+      "type": "battery",
+      "key": "󰁹  Battery",
+      "keyWidth": 14
+    },
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle",
+      "paddingLeft": 2
+    }
+  ]
+}
+
+
