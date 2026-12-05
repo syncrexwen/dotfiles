@@ -9,6 +9,7 @@
 # 1. Appearance
 # --------------------
 theme = Nord
+# theme = Flexoki Dark
 
 font-family = FiraMono Nerd Font
 font-family = PingFang SC
