@@ -182,3 +182,8 @@ run = 'layout floating'
 if.app-id = 'com.mitchellh.ghostty'
 run = 'layout tiling'
 
+# UPDF
+[[on-window-detected]]
+if.app-id = 'com.superace.updf.mac'
+run = 'layout tiling'
+
