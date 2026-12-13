@@ -1,8 +1,8 @@
 # proxy
 alias proxy_off='unset http_proxy; unset https_proxy; unset all_proxy'
 alias geph_proxy_on='export https_proxy=http://127.0.0.1:9910;export http_proxy=http://127.0.0.1:9910;export all_proxy=socks5://127.0.0.1:9909'
-alias walless_proxy_on='export https_proxy=http://127.0.0.1:7897;export http_proxy=http://127.0.0.1:7897;export all_proxy=socks5://127.0.0.1:7897'
-walless_proxy_on
+alias clash_verge_proxy_on='export https_proxy=http://127.0.0.1:7897;export http_proxy=http://127.0.0.1:7897;export all_proxy=socks5://127.0.0.1:7897'
+clash_verge_proxy_on
 
 # --- zsh config ---
 # starship
@@ -32,7 +32,7 @@ export UV_DEFAULT_INDEX="https://pypi.tuna.tsinghua.edu.cn/simple"
 export GPG_TTY=$(tty)
 
 # my-aliases
-[[ -f ~/.my_aliases ]] && source ~/.my_aliases
+[[ -f ~/.my/init.zsh ]] && source ~/.my/init.zsh
 
 # activate zoxide
 eval "$(zoxide init zsh --cmd cd)"
