@@ -195,4 +195,5 @@
     "*.copilotmd": "vscode.markdown.preview.editor",
     "*.html": "workbench.editor.browser",
   },
+  "python.analysis.typeCheckingMode": "standard",
 }
