@@ -239,6 +239,6 @@ function zmm() {
 }
 # open default workspace
 function mi() {
-  marta --new-window "$HOME/Documents/00-Inbox" "$HOME"
+  marta --new-window "$HOME/Documents/00-Workspace" "$HOME"
 }
 
