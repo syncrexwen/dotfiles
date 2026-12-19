@@ -24,6 +24,7 @@ cask "marta"                     # Extensible two-pane file manager.
 # Browsers
 # ------------------------------------------------------------
 cask "google-chrome"             # Google Chrome browser.
+cask "firefox"                   # Firefox web browser.
 
 # ------------------------------------------------------------
 # Cloud Storage & Sync
