@@ -43,6 +43,7 @@ cask "ticktick"                  # Task manager.
 cask "typora"                    # Markdown editor.
 cask "thorium"                   # EPUB reader.
 cask "skim"                      # PDF reader.
+cask "time-out"                  # Customizable timing of breaks.
 
 # ------------------------------------------------------------
 # AI tools
