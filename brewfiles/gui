@@ -67,6 +67,7 @@ cask "steam"                     # Game distribution platform.
 # Creative Tools
 # ------------------------------------------------------------
 cask "adobe-creative-cloud"      # Adobe Creative Cloud manager.
+cask "excalidrawz"               # Amazing whiteboard simulator, desktop client for Excalidraw.
 
 # ------------------------------------------------------------
 # System Utilities
