@@ -81,6 +81,7 @@ cask "mos"                       # Smooth scrolling and mouse wheel utility.
 cask "keka"                      # Archive manager.
 cask "the-unarchiver"            # Archive extraction utility.
 cask "keycastr"                  # Open-source keystroke visualiser.
+cask "neohtop"                   # Htop on steroids.
 
 # ------------------------------------------------------------
 # Networking & Security
