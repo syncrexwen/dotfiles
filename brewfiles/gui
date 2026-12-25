@@ -88,6 +88,8 @@ cask "neohtop"                   # Htop on steroids.
 # ------------------------------------------------------------
 cask "tailscale-app"             # WireGuard-based mesh VPN.
 cask "wireshark-app"             # Network protocol analyzer.
+brew "bitwarden-cli"             # bitwarden cli tool.
+cask "bitwarden"                 # Open source desktop password manager with encrypted vault and autofilling.
 
 # ------------------------------------------------------------
 # Medical Imaging
