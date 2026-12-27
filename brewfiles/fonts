@@ -15,3 +15,4 @@ cask "font-noto-sans-cjk-sc"     # Noto Sans Simplified Chinese.
 cask "font-noto-serif"           # Noto Serif.
 cask "font-noto-serif-cjk-sc"    # Noto Serif Simplified Chinese.
 cask "font-playfair-display"     # Playfair Display serif font.
+brew "font-lxgw-wenkai"          # Chinese typeface with strokes based on regular-script handwriting.
