@@ -187,3 +187,8 @@ run = 'layout tiling'
 if.app-id = 'com.superace.updf.mac'
 run = 'layout tiling'
 
+# ExcalidrawZ
+[[on-window-detected]]
+if.app-id = 'com.chocoford.excalidraw'
+run = 'layout tiling'
+
