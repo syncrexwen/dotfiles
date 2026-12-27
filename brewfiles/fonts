@@ -7,6 +7,7 @@ cask "font-cousine-nerd-font"    # Cousine Nerd Font.
 cask "font-fira-code-nerd-font"  # Fira Code Nerd Font.
 cask "font-fira-mono-nerd-font"  # Fira Mono Nerd Font.
 cask "font-jetbrains-mono-nerd-font" # JetBrains Mono Nerd Font.
+cask "font-cormorant-garamond"   # high-contrast display version of garamond font.
 
 cask "font-lato"                 # Lato sans-serif font.
 cask "font-noto-sans"            # Noto Sans.
